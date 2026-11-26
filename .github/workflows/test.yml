@@ -13,11 +13,15 @@ jobs:
           # cover each arch and OS at least once.
           - arch: armv6
             distro: bullseye
+          - arch: armv6
+            distro: trixie
           - arch: armv7
             distro: bullseye
           - arch: s390x
             distro: trixie
           - arch: ppc64le
+            distro: alpine_latest
+          - arch: loongarch64
             distro: alpine_latest
           - arch: riscv64
             distro: ubuntu22.04
